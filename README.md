@@ -13,7 +13,7 @@ I build backend services in Python: a person signs in, a record has an owner, an
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=py,ts,fastapi,nodejs,postgres,docker,git,react,nextjs" alt="Python, TypeScript, FastAPI, Node.js, PostgreSQL, Docker, Git, React, Next.js" />
+<img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,git" alt="Python,FastAPI,PostgreSQL, Docker, Git" />
 
 </div>
 
@@ -25,13 +25,8 @@ REST API for personal expenses. A person registers, receives a short-lived JWT, 
 
 PostgreSQL 16, SQLAlchemy, Alembic, Docker Compose, and pytest for the auth and expense paths.
 
-### 02 · [Northline Desk](https://github.com/mertbatuhan0/northline-desk-)
 
-A dispatch board for a city that fits on one screen. Incidents, weather, blocked streets, and the station clock enter a local priority queue. Six handlers assign units, raise calls that wait, move crews, and write the radio log.
-
-The queue stays on the machine: in the browser tab, and in one Node process. Next.js on the surface, the same engine underneath.
-
-### 03 · [Neon Drift](https://github.com/mertbatuhan0/neon-drift)
+### 02 · [Neon Drift](https://github.com/mertbatuhan0/neon-drift)
 
 Browser racing on a neon circuit. One driver can start alone; a full room is two to four. I built the game server and the networking: rooms, WebSocket input, lap events, and a leaderboard consumer.
 
@@ -41,20 +36,6 @@ Playable at [team3-game.codewithpeter.com](https://team3-game.codewithpeter.com)
 
 A retail simulation in Python. A `Product` base, an `Electronic` subclass, and associations between shop, catalog, and customer. Cart and checkout sit on the objects.
 
-## Working rules
-
-- A record has an owner, and every query respects that.
-- The project starts with one command.
-- A broken rule should fail a test.
-
-## Also on GitHub
-
-Smaller studies in the same direction: a [library model](https://github.com/mertbatuhan0/library-management), a [to-do list](https://github.com/mertbatuhan0/ToDo-App) with explicit error handling, a [PokéAPI client](https://github.com/mertbatuhan0/pokemon-client), and a [book factory](https://github.com/mertbatuhan0/book-factory).
-
-<div align="center">
-
-<img height="180" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mertbatuhan0&theme=github_dark" />
-<img height="180" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mertbatuhan0&theme=github_dark" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
