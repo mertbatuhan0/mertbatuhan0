@@ -32,14 +32,6 @@ Browser racing on a neon circuit. One driver can start alone; a full room is two
 
 Playable at [team3-game.codewithpeter.com](https://team3-game.codewithpeter.com), with Muhsin Arsu and Rita Gadlela.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
-  <img alt="A snake eating through the contribution graph" src="assets/github-snake.svg" />
-</picture>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:0d419d,100:0d1117&height=100&section=footer" width="100%" alt="" />
-
-Warsaw, Poland
 
 </div>
