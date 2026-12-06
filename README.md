@@ -13,7 +13,7 @@ I build backend services in Python: a person signs in, a record has an owner, an
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,git" alt="Python,FastAPI,PostgreSQL, Docker, Git" />
+<img src="https://skillicons.dev/icons?i=py,java,fastapi,postgres,docker,git" alt="Python,Java,FastAPI,PostgreSQL, Docker, Git" />
 
 </div>
 
@@ -31,11 +31,6 @@ PostgreSQL 16, SQLAlchemy, Alembic, Docker Compose, and pytest for the auth and 
 Browser racing on a neon circuit. One driver can start alone; a full room is two to four. I built the game server and the networking: rooms, WebSocket input, lap events, and a leaderboard consumer.
 
 Playable at [team3-game.codewithpeter.com](https://team3-game.codewithpeter.com), with Muhsin Arsu and Rita Gadlela.
-
-### 04 · [Master Shop](https://github.com/mertbatuhan0/master-shop-system)
-
-A retail simulation in Python. A `Product` base, an `Electronic` subclass, and associations between shop, catalog, and customer. Cart and checkout sit on the objects.
-
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
