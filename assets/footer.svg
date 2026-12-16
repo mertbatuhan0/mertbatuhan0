@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" overflow="hidden" aria-hidden="true">
+  <style>
+    .tide-back { animation: tideBack 32s ease-in-out infinite; }
+    .tide-front { animation: tideFront 44s ease-in-out infinite; }
+    .intro { animation: fadeIn 1.15s ease-out forwards; }
+    @keyframes tideBack {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(11px); }
+    }
+    @keyframes tideFront {
+      0%, 100% { transform: translateY(7px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .tide-back, .tide-front, .intro { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="48%" stop-color="#0d419d"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <g class="tide-back">
+    <path fill="#58a6ff" d="M0,160.0 L0,24.0 C150.0,24.0 150.0,12.0 300.0,12.0 C450.0,12.0 450.0,28.0 600.0,28.0 C750.0,28.0 750.0,14.0 900.0,14.0 C1050.0,14.0 1050.0,22.0 1200.0,22.0 L1200.0,160.0 Z"/>
+  </g>
+  <g class="tide-front">
+    <path fill="url(#wash)" d="M0,160.0 L0,40.0 C150.0,40.0 150.0,28.0 300.0,28.0 C450.0,28.0 450.0,44.0 600.0,44.0 C750.0,44.0 750.0,30.0 900.0,30.0 C1050.0,30.0 1050.0,38.0 1200.0,38.0 L1200.0,160.0 Z"/>
+  </g>
+</svg>
