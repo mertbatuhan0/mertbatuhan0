@@ -6,13 +6,6 @@
   </picture>
 </div>
 
-<p align="right">
-  <sub>
-    <a href="https://www.linkedin.com/in/batuhan-mert-elma-60a9a9363">LinkedIn ↗</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="mailto:batuhanmertelma20@gmail.com">batuhanmertelma20@gmail.com ↗</a>
-  </sub>
-</p>
 
 > I am a Computer Science student in Warsaw. I build backend services and APIs with **Python / FastAPI**, store application data in **PostgreSQL**, and keep each user's records behind authentication.
 
@@ -30,8 +23,8 @@
 | :--- | :--- |
 | **Backend & API** | `Python` · `FastAPI` · `Pydantic` · `SQLAlchemy` · `JWT` |
 | **Data & Infrastructure** | `PostgreSQL` · `Alembic` · `Docker` · `Git` · `uv` |
-| **Real-time systems** | `TypeScript` · `Node.js` · `WebSocket` |
-| **AI features** | `Google Gemini` |
+| **Real-time systems** |`WebSocket` |
+| **AI features** | `Google Gemini`· `Grok`· `Claude`   |
 
 <br/>
 
