@@ -29,5 +29,5 @@
 <br/>
 
 <p align="center">
-  <sub>For a conversation or collaboration, reach me by <a href="mailto:batuhanmertelma20@gmail.com">email</a> or on <a href="https://www.linkedin.com/in/batuhan-mert-elma-60a9a9363">LinkedIn</a>.</sub>
+  <sub> For a conversation or collaboration, reach me by <a href="mailto:batuhanmertelma20@gmail.com">email</a> or on <a href="https://www.linkedin.com/in/batuhan-mert-elma-60a9a9363">LinkedIn</a>.</sub>
 </p>
